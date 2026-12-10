@@ -31,3 +31,6 @@ def pass_rate(scores, pass_mark=50):
         if s >= pass_mark:
             x = x + 1
     return x / len(scores) * 100
+
+
+# Gulshan changed a bit of code here to test the pull request functionality
