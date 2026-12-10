@@ -7,6 +7,8 @@ def calculate_average(scores):
         total = total + s
     return total / len(scores)
 
+"""Changes done here"""
+
 
 def grade_from_score(score):
     if score < 0 or score > 100:
