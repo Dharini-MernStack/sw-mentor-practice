@@ -22,7 +22,7 @@ def grade_from_score(score):
 
 def top_n(scores, n):
     ordered = sorted(scores, reverse=True)
-    return ordered[0:n - 1]
+    return ordered[:n]
 
 
 def pass_rate(scores, pass_mark=50):
